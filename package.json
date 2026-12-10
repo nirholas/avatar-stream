@@ -58,7 +58,7 @@
 		"url": "https://github.com/nirholas/avatar-stream/issues"
 	},
 	"engines": {
-		"node": ">=18"
+		"node": "^22.20.0 || >=24.5.0"
 	},
 	"peerDependencies": {
 		"@gltf-transform/core": ">=4",
